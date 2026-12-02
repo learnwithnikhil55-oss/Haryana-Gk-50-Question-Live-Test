@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haryana GK 50 MCQ Test - PrepzoraExamPoint</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari & Poppins for bold Hindi legibility -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700;800;900&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f4ff 0%, #e0e7ff 50%, #fdf2f8 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Custom Animations */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+
+        @keyframes popBounce {
+            0% { transform: scale(0.3) translateY(40px); opacity: 0; }
+            50% { transform: scale(1.08) translateY(-10px); opacity: 1; }
+            75% { transform: scale(0.95) translateY(4px); }
+            100% { transform: scale(1) translateY(0); opacity: 1; }
+        }
+
+        @keyframes pointFinger {
+            0%, 100% { transform: rotate(0deg) translateX(0); }
+            25% { transform: rotate(-12deg) translateX(-6px); }
+            75% { transform: rotate(10deg) translateX(6px); }
+        }
+
+        @keyframes laughHead {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-4px) rotate(-5deg); }
+            75% { transform: translateY(-4px) rotate(5deg); }
+        }
+
+        @keyframes slideDownFade {
+            from { opacity: 0; transform: translateY(-12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-float {
+            animation: floatSlow 3s ease-in-out infinite;
+        }
+
+        .animate-cartoon-pop {
+            animation: popBounce 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-finger {
+            transform-origin: bottom left;
+            animation: pointFinger 0.5s ease-in-out infinite;
+        }
+
+        .animate-laugh {
+            transform-origin: center;
+            animation: laughHead 0.35s ease-in-out infinite;
+        }
+
+        .animate-extra-info {
+            animation: slideDownFade 0.4s ease-out forwards;
+        }
+
+        /* Confetti / Ribbon Canvas */
+        #celebration-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* Custom Scrollbar for Palette */
+        .palette-scroll::-webkit-scrollbar {
+            height: 6px;
+            width: 6px;
+        }
+        .palette-scroll::-webkit-scrollbar-thumb {
+            background: #818cf8;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="text-slate-900 select-none pb-12">
+
+    <!-- Celebration Ribbon Canvas -->
+    <canvas id="celebration-canvas"></canvas>
+
+    <!-- Custom Toast / Message Box (Replaces alert) -->
+    <div id="toast-box" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden transition-all duration-300">
+        <div id="toast-content" class="bg-slate-900 text-white font-extrabold px-6 py-3 rounded-2xl shadow-2xl border-2 border-indigo-400 text-center text-sm sm:text-base">
+        </div>
+    </div>
+
+    <!-- Top Header with PrepzoraExamPoint Colorful Logo in Top-Right Corner -->
+    <header class="bg-white/95 backdrop-blur-md shadow-md border-b-4 border-indigo-600 sticky top-0 z-40">
+        <div class="max-w-5xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+            <!-- Left: Quiz Title -->
+            <div class="flex flex-col">
+                <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-indigo-600">HSSC CET & Group C/D विशेष</span>
+                <h1 class="text-base sm:text-2xl font-black text-slate-900 leading-tight">
+                    Haryana GK 50 MCQ Test
+                </h1>
+            </div>
+
+            <!-- Right Upper Corner: Colorful PrepzoraExamPoint Logo -->
+            <div class="flex items-center gap-2 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 p-1.5 sm:px-3.5 sm:py-2 rounded-2xl shadow-lg border-2 border-amber-300 shrink-0 animate-float">
+                <!-- Colorful Cap & Book SVG Icon -->
+                <div class="bg-white p-1.5 rounded-xl shadow-inner flex items-center justify-center">
+                    <svg class="w-6 h-6 sm:w-7 sm:h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Graduation Cap -->
+                        <path d="M32 8L4 22L32 36L60 22L32 8Z" fill="#4F46E5"/>
+                        <path d="M32 8L60 22L32 36V8Z" fill="#7C3AED"/>
+                        <path d="M14 28V41C14 46 22 50 32 50C42 50 50 46 50 41V28L32 37L14 28Z" fill="#EC4899"/>
+                        <!-- Gold Tassel -->
+                        <path d="M54 25V42" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="54" cy="44" r="3.5" fill="#FBBF24"/>
+                        <!-- Open Book Accent -->
+                        <path d="M22 54C26 52 30 53 32 55C34 53 38 52 42 54" stroke="#10B981" stroke-width="3.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col leading-none pr-1">
+                    <span class="text-xs sm:text-base font-black tracking-tight text-white drop-shadow">
+                        Prepzora<span class="text-amber-300">Exam</span><span class="text-cyan-200">Point</span>
+                    </span>
+                    <span class="text-[10px] sm:text-xs font-extrabold text-amber-100 tracking-wide">सफलता की कुंजी</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Live Stats Sticky Sub-bar (Visible during Quiz) -->
+        <div id="live-stats-bar" class="hidden bg-slate-900 text-white px-3 sm:px-6 py-2 border-t border-slate-700">
+            <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-base font-extrabold">
+                <!-- Question Progress -->
+                <div class="flex items-center gap-1.5 bg-indigo-600/90 px-3 py-1 rounded-xl border border-indigo-400">
+                    <span>प्रश्न:</span>
+                    <span id="stat-progress" class="text-amber-300 font-black">1 / 50</span>
+                </div>
+
+                <!-- Correct & Wrong Live Counters -->
+                <div class="flex items-center gap-2 sm:gap-4">
+                    <div class="flex items-center gap-1.5 bg-emerald-600/30 border-2 border-emerald-500 px-3 py-1 rounded-xl text-emerald-300">
+                        <span>✅ सही:</span>
+                        <span id="stat-correct" class="text-white font-black text-sm sm:text-lg">0</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 bg-rose-600/30 border-2 border-rose-500 px-3 py-1 rounded-xl text-rose-300">
+                        <span>❌ गलत:</span>
+                        <span id="stat-wrong" class="text-white font-black text-sm sm:text-lg">0</span>
+                    </div>
+                </div>
+
+                <!-- 30 Minute Countdown Timer -->
+                <div id="timer-badge" class="flex items-center gap-1.5 bg-amber-500 text-slate-950 px-3 py-1 rounded-xl font-black shadow">
+                    <span>⏱️ समय:</span>
+                    <span id="stat-timer" class="tracking-wider">30:00</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-4xl mx-auto px-3 sm:px-6 mt-5">
+
+        <!-- ==================== 1. START SCREEN ==================== -->
+        <section id="start-screen" class="bg-white rounded-3xl shadow-2xl border-4 border-indigo-100 p-5 sm:p-8 transition-all">
+            <div class="text-center mb-6">
+                <span class="inline-block bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-black text-xs sm:text-sm px-4 py-1.5 rounded-full shadow mb-3">
+                    🔥 हरियाणा सामान्य ज्ञान (50 महत्वपूर्ण प्रश्न)
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-2">
+                    Haryana GK 50 MCQ Test
+                </h2>
+                <p class="text-slate-700 font-bold text-sm sm:text-lg">
+                    अपनी तैयारी को परखें! सभी 50 प्रश्नों के सही उत्तर, विस्तृत व्याख्या और लाइव स्कोरकार्ड के साथ।
+                </p>
+            </div>
+
+            <!-- Rules Cards -->
+            <div class="grid grid-cols-3 gap-2 sm:gap-4 mb-6 text-center">
+                <div class="bg-indigo-50 border-2 border-indigo-200 p-3 rounded-2xl">
+                    <div class="text-xl sm:text-2xl mb-1">📝</div>
+                    <div class="text-xs sm:text-sm font-extrabold text-indigo-900">कुल प्रश्न</div>
+                    <div class="text-base sm:text-xl font-black text-indigo-600">50 MCQ</div>
+                </div>
+                <div class="bg-amber-50 border-2 border-amber-200 p-3 rounded-2xl">
+                    <div class="text-xl sm:text-2xl mb-1">⏳</div>
+                    <div class="text-xs sm:text-sm font-extrabold text-amber-900">कुल समय</div>
+                    <div class="text-base sm:text-xl font-black text-amber-600">30 मिनट</div>
+                </div>
+                <div class="bg-emerald-50 border-2 border-emerald-200 p-3 rounded-2xl">
+                    <div class="text-xl sm:text-2xl mb-1">💡</div>
+                    <div class="text-xs sm:text-sm font-extrabold text-emerald-900">व्याख्या</div>
+                    <div class="text-base sm:text-xl font-black text-emerald-600">संपूर्ण तथ्य</div>
+                </div>
+            </div>
+
+            <!-- Student Entry Form -->
+            <form id="start-form" class="space-y-4 max-w-lg mx-auto">
+                <div>
+                    <label for="student-name" class="block text-base sm:text-lg font-black text-slate-800 mb-1.5">
+                        विद्यार्थी का पूरा नाम (Student Name) <span class="text-rose-600">*</span>
+                    </label>
+                    <input type="text" id="student-name" required placeholder="अपना नाम यहाँ लिखें..."
+                        class="w-full px-4 py-3.5 rounded-2xl border-2 border-indigo-300 focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100 outline-none font-extrabold text-base sm:text-lg text-slate-900 bg-slate-50">
+                </div>
+
+                <div>
+                    <label for="student-city" class="block text-base sm:text-lg font-black text-slate-800 mb-1.5">
+                        शहर / जिला या मोबाइल नंबर (City / Mobile - वैकल्पिक)
+                    </label>
+                    <input type="text" id="student-city" placeholder="जैसे: रोहतक / हिसार / 98765XXXXX"
+                        class="w-full px-4 py-3.5 rounded-2xl border-2 border-indigo-300 focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100 outline-none font-extrabold text-base sm:text-lg text-slate-900 bg-slate-50">
+                </div>
+
+                <button type="submit"
+                    class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-700 hover:to-pink-700 text-white font-black text-lg sm:text-xl shadow-xl hover:shadow-2xl transform active:scale-95 transition-all cursor-pointer flex items-center justify-center gap-2">
+                    <span>🚀 टेस्ट शुरू करें (Start Quiz)</span>
+                </button>
+            </form>
+
+            <!-- Footer Bar: Total Attempts Badge + Admin Button -->
+            <div class="mt-8 pt-5 border-t-2 border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="flex items-center gap-2 bg-purple-100 text-purple-900 px-4 py-2 rounded-xl font-extrabold text-xs sm:text-sm border border-purple-200">
+                    <span>👥 अब तक कुल विद्यार्थी टेस्ट दे चुके हैं:</span>
+                    <span id="live-total-attempts" class="bg-purple-700 text-white px-2.5 py-0.5 rounded-lg font-black">0</span>
+                </div>
+
+                <button type="button" id="open-admin-btn"
+                    class="text-xs sm:text-sm font-extrabold text-slate-600 hover:text-indigo-700 bg-slate-100 hover:bg-indigo-50 px-4 py-2 rounded-xl border border-slate-300 transition-all cursor-pointer">
+                    📊 शिक्षक डैशबोर्ड / परिणाम देखें
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== 2. QUIZ GAMEPLAY SCREEN ==================== -->
+        <section id="quiz-screen" class="hidden space-y-5">
+            <!-- Student Greeting Banner -->
+            <div class="bg-white/90 rounded-2xl px-4 py-2.5 shadow border border-indigo-100 flex items-center justify-between">
+                <div class="text-xs sm:text-sm font-extrabold text-slate-700">
+                    👤 परीक्षार्थी: <span id="display-student-name" class="text-indigo-700 font-black"></span>
+                </div>
+                <button type="button" id="toggle-palette-btn"
+                    class="text-xs sm:text-sm font-black bg-indigo-100 text-indigo-800 px-3 py-1.5 rounded-xl hover:bg-indigo-200 transition cursor-pointer">
+                    🔢 सभी प्रश्न (1-50)
+                </button>
+            </div>
+
+            <!-- Collapsible Question Palette Grid (1 to 50) -->
+            <div id="question-palette-box" class="hidden bg-white rounded-2xl p-4 shadow-xl border-2 border-indigo-200">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-black text-sm sm:text-base text-slate-800">प्रश्न सूची (सीधे किसी भी प्रश्न पर जाएं):</span>
+                    <div class="flex items-center gap-2 text-xs font-extrabold">
+                        <span class="px-2 py-0.5 rounded bg-emerald-500 text-white">सही</span>
+                        <span class="px-2 py-0.5 rounded bg-rose-500 text-white">गलत</span>
+                        <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700">शेष</span>
+                    </div>
+                </div>
+                <div id="palette-grid" class="grid grid-cols-10 sm:grid-cols-10 gap-1.5 max-h-48 overflow-y-auto palette-scroll p-1">
+                    <!-- Buttons 1-50 injected by JS -->
+                </div>
+            </div>
+
+            <!-- Main Question Card -->
+            <div class="bg-white rounded-3xl shadow-2xl border-4 border-indigo-100 p-4 sm:p-7 relative overflow-hidden">
+                <!-- Question Number Pill -->
+                <div class="flex items-center justify-between mb-3">
+                    <span id="q-number-badge" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-black text-sm sm:text-base px-4 py-1.5 rounded-xl shadow">
+                        प्रश्न 1 / 50
+                    </span>
+                    <span id="q-status-tag" class="text-xs sm:text-sm font-extrabold text-slate-500">
+                        सही विकल्प चुनें
+                    </span>
+                </div>
+
+                <!-- Question Text (Bold Hindi) -->
+                <h3 id="question-text" class="text-lg sm:text-2xl font-black text-slate-900 leading-relaxed mb-6">
+                    <!-- Question text loaded here -->
+                </h3>
+
+                <!-- 4 Options Container -->
+                <div id="options-container" class="space-y-3 sm:space-y-4">
+                    <!-- Options A, B, C, D injected here -->
+                </div>
+
+                <!-- Extra Information Box (Revealed smoothly after answering) -->
+                <div id="extra-info-box" class="hidden mt-6 bg-gradient-to-r from-amber-50 via-yellow-50 to-orange-50 border-l-8 border-amber-500 rounded-2xl p-4 sm:p-5 shadow-md animate-extra-info">
+                    <div class="flex items-center gap-2 text-amber-800 font-black text-base sm:text-lg mb-1">
+                        <span>💡 अतिरिक्त जानकारी (महत्वपूर्ण तथ्य):</span>
+                    </div>
+                    <p id="extra-info-text" class="text-slate-900 font-extrabold text-sm sm:text-lg leading-relaxed">
+                        <!-- Extra info loaded here -->
+                    </p>
+                </div>
+
+                <!-- Bottom Navigation Buttons -->
+                <div class="mt-7 pt-4 border-t-2 border-slate-100 flex items-center justify-between gap-3">
+                    <button type="button" id="prev-btn"
+                        class="px-4 sm:px-6 py-3 rounded-2xl bg-slate-200 hover:bg-slate-300 disabled:opacity-40 text-slate-900 font-black text-sm sm:text-base transition cursor-pointer">
+                        ⬅️ पिछला प्रश्न
+                    </button>
+
+                    <button type="button" id="submit-quiz-btn"
+                        class="px-4 sm:px-6 py-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-black text-sm sm:text-base shadow-lg transition cursor-pointer">
+                        🏁 टेस्ट सबमिट करें
+                    </button>
+
+                    <button type="button" id="next-btn"
+                        class="px-4 sm:px-6 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-sm sm:text-base shadow-lg transition cursor-pointer">
+                        अगला प्रश्न ➡️
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. WRONG ANSWER CARTOON POPUP MODAL ==================== -->
+        <div id="wrong-cartoon-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4">
+            <div class="bg-white rounded-3xl border-4 border-rose-500 shadow-2xl max-w-sm w-full p-5 text-center animate-cartoon-pop relative">
+                <!-- Speech Bubble -->
+                <div class="bg-rose-100 border-2 border-rose-400 text-rose-900 font-black text-base sm:text-lg px-4 py-2.5 rounded-2xl mb-3 shadow-sm relative">
+                    "हाहा! गलत जवाब! 😂<br>
+                    <span class="text-indigo-700 text-lg sm:text-xl">Better luck next time!</span>"
+                </div>
+
+                <!-- Custom SVG Laughing & Finger-Pointing Cartoon Character -->
+                <div class="flex justify-center my-2">
+                    <svg class="w-40 h-40 sm:w-44 sm:h-44" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Soft Shadow -->
+                        <ellipse cx="95" cy="185" rx="55" ry="10" fill="#E2E8F0"/>
+                        
+                        <!-- Cartoon Body / Shirt -->
+                        <path d="M55 135C55 118 72 110 95 110C118 110 135 118 135 135L142 178H48L55 135Z" fill="#3B82F6" stroke="#1E3A8A" stroke-width="4"/>
+                        <!-- Collar -->
+                        <path d="M80 112L95 128L110 112" fill="#FACC15" stroke="#1E3A8A" stroke-width="3"/>
+
+                        <!-- Laughing Head Group -->
+                        <g class="animate-laugh">
+                            <!-- Ears -->
+                            <circle cx="52" cy="75" r="11" fill="#FDBA74" stroke="#9A3412" stroke-width="3.5"/>
+                            <circle cx="138" cy="75" r="11" fill="#FDBA74" stroke="#9A3412" stroke-width="3.5"/>
+                            
+                            <!-- Face -->
+                            <circle cx="95" cy="72" r="44" fill="#FED7AA" stroke="#9A3412" stroke-width="4"/>
+                            
+                            <!-- Spiky Funny Hair -->
+                            <path d="M53 58C55 30 75 20 95 22C115 20 135 30 137 58C128 42 115 38 95 40C75 38 62 42 53 58Z" fill="#1E293B"/>
+                            <path d="M85 23L95 10L103 23" fill="#1E293B"/>
+
+                            <!-- Laughing Closed Happy Eyes (^ ^) -->
+                            <path d="M68 64Q77 52 86 64" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+                            <path d="M104 64Q113 52 122 64" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+                            <!-- Laughing Tears -->
+                            <path d="M62 68C58 73 58 78 62 78C66 78 66 73 62 68Z" fill="#38BDF8"/>
+                            <path d="M128 68C124 73 124 78 128 78C132 78 132 73 128 68Z" fill="#38BDF8"/>
+
+                            <!-- Rosy Cheeks -->
+                            <circle cx="68" cy="77" r="6" fill="#FB7185" opacity="0.6"/>
+                            <circle cx="122" cy="77" r="6" fill="#FB7185" opacity="0.6"/>
+
+                            <!-- Wide Open Laughing Mouth -->
+                            <path d="M72 84C72 106 118 106 118 84H72Z" fill="#BE123C" stroke="#1E293B" stroke-width="3.5"/>
+                            <!-- Tongue -->
+                            <path d="M82 99C87 92 103 92 108 99C102 104 88 104 82 99Z" fill="#FB7185"/>
+                            <!-- Upper Teeth -->
+                            <path d="M75 85H115V90H75V85Z" fill="#FFFFFF"/>
+                        </g>
+
+                        <!-- Left Arm holding tummy laughing -->
+                        <path d="M56 132C42 145 55 162 82 156" stroke="#9A3412" stroke-width="11" stroke-linecap="round"/>
+                        <path d="M56 132C42 145 55 162 82 156" stroke="#FED7AA" stroke-width="6" stroke-linecap="round"/>
+
+                        <!-- Right Arm Pointing Finger at User! -->
+                        <g class="animate-finger">
+                            <path d="M132 132L166 115" stroke="#9A3412" stroke-width="12" stroke-linecap="round"/>
+                            <path d="M132 132L166 115" stroke="#FED7AA" stroke-width="7" stroke-linecap="round"/>
+                            <!-- Pointing Hand & Extended Index Finger -->
+                            <circle cx="168" cy="114" r="9" fill="#FED7AA" stroke="#9A3412" stroke-width="3"/>
+                            <path d="M172 111L192 104" stroke="#9A3412" stroke-width="9" stroke-linecap="round"/>
+                            <path d="M172 111L192 104" stroke="#FED7AA" stroke-width="5" stroke-linecap="round"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <button type="button" id="close-cartoon-btn"
+                    class="w-full py-3 rounded-2xl bg-gradient-to-r from-rose-600 to-orange-600 hover:from-rose-700 hover:to-orange-700 text-white font-black text-base sm:text-lg shadow-lg cursor-pointer transition">
+                    ठीक है, व्याख्या देखें 👍
+                </button>
+            </div>
+        </div>
+
+        <!-- ==================== 4. FINAL RESULT SCREEN ==================== -->
+        <section id="result-screen" class="hidden bg-white rounded-3xl shadow-2xl border-4 border-indigo-200 p-5 sm:p-8 text-center">
+            <div class="inline-block bg-emerald-100 text-emerald-800 font-black px-4 py-1.5 rounded-full text-xs sm:text-sm mb-3">
+                🎉 परीक्षा पूर्ण हुई! आपका स्कोर सेव कर लिया गया है
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mb-1">
+                परीक्षा परिणाम (Result Card)
+            </h2>
+            <p id="result-student-info" class="text-indigo-700 font-extrabold text-base sm:text-xl mb-6"></p>
+
+            <!-- Big Score Circle -->
+            <div class="w-36 h-36 sm:w-44 sm:h-44 mx-auto rounded-full bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 p-2 shadow-xl mb-6 flex items-center justify-center">
+                <div class="w-full h-full bg-white rounded-full flex flex-col items-center justify-center">
+                    <span class="text-xs sm:text-sm font-extrabold text-slate-500">कुल अंक</span>
+                    <span id="res-score" class="text-3xl sm:text-4xl font-black text-indigo-700">0 / 50</span>
+                    <span id="res-percent" class="text-xs sm:text-sm font-black text-emerald-600">0%</span>
+                </div>
+            </div>
+
+            <!-- Breakdown Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                <div class="bg-emerald-50 border-2 border-emerald-300 p-3.5 rounded-2xl">
+                    <div class="text-xs sm:text-sm font-extrabold text-emerald-800">✅ सही उत्तर</div>
+                    <div id="res-correct" class="text-2xl font-black text-emerald-600">0</div>
+                </div>
+                <div class="bg-rose-50 border-2 border-rose-300 p-3.5 rounded-2xl">
+                    <div class="text-xs sm:text-sm font-extrabold text-rose-800">❌ गलत उत्तर</div>
+                    <div id="res-wrong" class="text-2xl font-black text-rose-600">0</div>
+                </div>
+                <div class="bg-slate-100 border-2 border-slate-300 p-3.5 rounded-2xl">
+                    <div class="text-xs sm:text-sm font-extrabold text-slate-700">⚪ छोड़े गए</div>
+                    <div id="res-unattempted" class="text-2xl font-black text-slate-800">0</div>
+                </div>
+                <div class="bg-amber-50 border-2 border-amber-300 p-3.5 rounded-2xl">
+                    <div class="text-xs sm:text-sm font-extrabold text-amber-800">⏱️ लिया गया समय</div>
+                    <div id="res-time" class="text-xl sm:text-2xl font-black text-amber-600">00:00</div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <button type="button" id="review-answers-btn"
+                    class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-base shadow-lg cursor-pointer transition">
+                    📖 सभी प्रश्नों के उत्तर देखें
+                </button>
+                <button type="button" id="restart-quiz-btn"
+                    class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-base shadow-lg cursor-pointer transition">
+                    🔄 पुनः टेस्ट दें (Restart)
+                </button>
+                <button type="button" id="result-admin-btn"
+                    class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-900 text-white font-black text-base shadow-lg cursor-pointer transition">
+                    📊 सभी विद्यार्थियों का रिकॉर्ड
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== 5. ADMIN / TEACHER DASHBOARD MODAL ==================== -->
+        <section id="admin-screen" class="hidden bg-white rounded-3xl shadow-2xl border-4 border-purple-200 p-5 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b-2 border-slate-100 mb-5">
+                <div>
+                    <h2 class="text-xl sm:text-3xl font-black text-slate-900">
+                        📊 शिक्षक डैशबोर्ड (विद्यार्थी परिणाम सूची)
+                    </h2>
+                    <p class="text-xs sm:text-sm font-bold text-slate-600">
+                        PrepzoraExamPoint - Haryana GK 50 MCQ Test लाइव रिकॉर्ड
+                    </p>
+                </div>
+                <button type="button" id="close-admin-btn"
+                    class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-black text-sm cursor-pointer">
+                    ✖ बंद करें
+                </button>
+            </div>
+
+            <!-- Admin PIN Verification Box -->
+            <div id="admin-pin-box" class="max-w-md mx-auto bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-5 text-center my-4">
+                <div class="text-3xl mb-2">🔐</div>
+                <h3 class="text-lg font-black text-slate-900 mb-1">शिक्षक पिन दर्ज करें (Admin PIN)</h3>
+                <p class="text-xs font-bold text-slate-600 mb-4">डिफ़ॉल्ट पिन (PIN): <span class="text-indigo-700 font-black">1234</span></p>
+                <div class="flex gap-2">
+                    <input type="password" id="admin-pin-input" placeholder="PIN डालें (1234)" maxlength="6"
+                        class="flex-1 px-4 py-2.5 rounded-xl border-2 border-indigo-300 font-black text-center text-lg outline-none">
+                    <button type="button" id="verify-pin-btn"
+                        class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black cursor-pointer">
+                        खोलें
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admin Results Data Table (Visible after PIN) -->
+            <div id="admin-data-container" class="hidden space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3 bg-purple-50 p-4 rounded-2xl border border-purple-200">
+                    <div class="font-black text-purple-950 text-base sm:text-lg">
+                        कुल विद्यार्थियों ने टेस्ट दिया: <span id="admin-total-count" class="text-2xl text-purple-700 ml-1">0</span>
+                    </div>
+                    <div class="text-xs font-extrabold text-slate-600">
+                        * डेटा स्वतः अपडेट हो रहा है
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto rounded-2xl border-2 border-slate-200">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900 text-white text-xs sm:text-sm font-black">
+                                <th class="p-3">#</th>
+                                <th class="p-3">विद्यार्थी का नाम</th>
+                                <th class="p-3">शहर / मोबाइल</th>
+                                <th class="p-3">स्कोर (50 में से)</th>
+                                <th class="p-3">सही / गलत</th>
+                                <th class="p-3">दिनांक व समय</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-table-body" class="divide-y divide-slate-200 text-xs sm:text-sm font-extrabold text-slate-800">
+                            <tr>
+                                <td colspan="6" class="p-6 text-center text-slate-500">डेटा लोड हो रहा है...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Firebase SDK & Application Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // ==========================================
+        // 1. ALL 50 EXACT HARYANA GK QUESTIONS (HINDI)
+        // ==========================================
+        const quizQuestions = [
+            {
+                q: "1. हरियाणा में 'हड़प्पा सभ्यता' के किस स्थल से जुते हुए खेत और नक्काशीदार ईंटों के साक्ष्य नहीं, बल्कि 'अग्निवेदियां' और 'समुद्री सीप' (Marine Shells) प्राप्त हुए हैं?",
+                options: ["राखीगढ़ी", "बनावली", "मिताथल", "कुणाल"],
+                correct: 1,
+                extra: "बनाववली फतेहाबाद जिले में सरस्वती नदी के तट पर स्थित है। यहाँ से मिट्टी का बना हल (खिलौना) और अच्छी किस्म के जौ के साक्ष्य भी मिले हैं।"
+            },
+            {
+                q: "2. तोमर वंश के किस शासक ने 'सूरजकुंड' का निर्माण करवाया था और उन्हें किस अन्य नाम से भी जाना जाता है?",
+                options: ["अनंगपाल प्रथम - महिपाल", "सूरजपाल - सूरजमल", "अनंगपाल द्वितीय - मदनपाल", "गोपाल सिंह - सूरजसेन"],
+                correct: 1,
+                extra: "यह निर्माण 10वीं शताब्दी में अरावली की पहाड़ियों की तलहटी में किया गया था। इसे पहले 'मयूर झील' के नाम से भी जाना जाता था।"
+            },
+            {
+                q: "3. 1857 की क्रांति के दौरान 'बल्लभगढ़' (फरीदाबाद) के किस शासक को दिल्ली के चांदनी चौक में फांसी दी गई थी?",
+                options: ["राजा नाहर सिंह", "राव तुलाराम", "नवाब अब्दुर रहमान खान", "सदरुद्दीन मेवाती"],
+                correct: 0,
+                extra: "उन्हें 9 जनवरी 1858 को फांसी दी गई थी। वे अंतिम मुगल सम्राट बहादुर शाह जफर के प्रमुख सहयोगियों में से एक थे।"
+            },
+            {
+                q: "4. हरियाणा के किस जिले में 'कौशल्या बांध' (Kaushalya Dam) स्थित है और यह किस नदी पर बना है?",
+                options: ["यमुनानगर - यमुना नदी", "पंचकूला - कौशल्या नदी", "अंबाला - टांगरी नदी", "कुरुक्षेत्र - मारकंडा नदी"],
+                correct: 1,
+                extra: "कौशल्या नदी घग्गर नदी की एक सहायक नदी है। इस बांध का निर्माण पिंजौर के पास वर्ष 2008 से 2012 के बीच किया गया था।"
+            },
+            {
+                q: "5. हरियाणा में 'शहद व्यापार केंद्र' (Honey Trade Centre) की स्थापना किस जिले में की गई है?",
+                options: ["कुरुक्षेत्र", "यमुनानगर", "करनाल", "अंबाला"],
+                correct: 0,
+                extra: "यह केंद्र कुरुक्षेत्र के रामनगर में 'एकीकृत मधुमक्खी पालन विकास केंद्र' (IBDC) के अंतर्गत स्थापित किया गया है।"
+            },
+            {
+                q: "6. हरियाणा में 'सच्चर फॉर्मूला' के विरोध में किस समिति का गठन किया गया था?",
+                options: ["फजल अली आयोग", "शाह आयोग", "लाला लाजपत राय समिति", "उपरोक्त में से कोई नहीं (पंजाब रीजनल फॉर्मूला बाद में आया)"],
+                correct: 3,
+                extra: "सच्चर फॉर्मूला (1949) की विफलता के बाद भारत सरकार ने 1953 में फजल अली आयोग (राज्य पुनर्गठन आयोग) का गठन किया था।"
+            },
+            {
+                q: "7. हरियाणा के किस जिले में 'खोखराकोट' के अलावा 'नौरंगाबाद' का प्राचीन टीला स्थित है, जहां से यौधेय गणराज्य के सिक्के मिले हैं?",
+                options: ["भिवानी", "रोहतक", "हिसार", "झज्जर"],
+                correct: 0,
+                extra: "नौरंगाबाद भिवानी जिले में स्थित है। प्राचीन काल में इसका नाम 'प्रकृतानाक' था और यह यौधेय गणराज्य की राजधानी हुआ करती थी।"
+            },
+            {
+                q: "8. हरियाणा में 'चौधरी देवीलाल हर्बल नेचर पार्क' किस जिले के चूहड़पुर गांव में स्थित है?",
+                options: ["पंचकूला", "यमुनानगर", "कुरुक्षेत्र", "अंबाला"],
+                correct: 1,
+                extra: "इसे 'रुद्राक्ष वाटिका' के नाम से भी जाना जाता है। इसका उद्घाटन वर्ष 2001 में तत्कालीन मुख्यमंत्री ओमप्रकाश चौटाला द्वारा किया गया था।"
+            },
+            {
+                q: "9. हरियाणा में 'अरावली का गोल्फ मैदान' (Aravalli Golf Course) किस जिले में स्थित है?",
+                options: ["गुरुग्राम", "फरीदाबाद", "नूंह", "रेवाड़ी"],
+                correct: 1,
+                extra: "इसकी स्थापना 1966 में की गई थी। इसे अमेरिका के प्रसिद्ध गोल्फ कोर्स आर्किटेक्ट स्टीफन के (Stephen Kay) द्वारा डिजाइन किया गया था।"
+            },
+            {
+                q: "10. हरियाणा में 'मंजीरा लोक नृत्य' मुख्य रूप से किस क्षेत्र में प्रसिद्ध है?",
+                options: ["बांगर क्षेत्र", "मेवात क्षेत्र", "अहीरवाल क्षेत्र", "खादर क्षेत्र"],
+                correct: 1,
+                extra: "इस नृत्य में बड़े आकार के नगाड़े, डफ और मंजीरे बजाए जाते हैं। यह मेवात क्षेत्र के पुरुषों और महिलाओं दोनों द्वारा किया जाता है।"
+            },
+            {
+                q: "11. हरियाणा के किस जिले में 'बाबा रामेश्वर धाम' (बामनवास) स्थित है?",
+                options: ["महेंद्रगढ़", "रेवाड़ी", "झज्जर", "भिवानी"],
+                correct: 0,
+                extra: "यह महेंद्रगढ़ के बामनवास गांव में स्थित है। यहां शिवरात्रि के अवसर पर विशाल मेला लगता है।"
+            },
+            {
+                q: "12. हरियाणा का पहला 'स्व-प्रेरित आदर्श गांव' (Self-motivated Adarsh Village) किसे घोषित किया गया था?",
+                options: ["सुई (भिवानी)", "दयालपुर (कुरुक्षेत्र)", "बीबीपुर (जींद)", "सिसाय (हिसार)"],
+                correct: 0,
+                extra: "इस गांव का विकास महादेवी परमार्थ ट्रस्ट द्वारा किया गया है। तत्कालीन राष्ट्रपति रामनाथ कोविंद ने 2021 में इस गांव का दौरा किया था।"
+            },
+            {
+                q: "13. हरियाणा में 'सिंधु घाटी सभ्यता' का स्थल 'कुणाल' किस नदी के सूखे हुए मार्ग पर स्थित है?",
+                options: ["घग्गर", "सरस्वती", "दृषद्वती", "यमुना"],
+                correct: 1,
+                extra: "कुणाल फतेहाबाद जिले में स्थित है। यहां से चांदी के दो मुकुट (Royal Crowns) और तांबे की मछली पकड़ने की बंसी मिली है।"
+            },
+            {
+                q: "14. हरियाणा में 'अंतरराष्ट्रीय गीता महोत्सव' के दौरान किस वर्ष से पहली बार 'भागीदार देश' (Partner Country) बनाने की परंपरा शुरू हुई थी?",
+                options: ["2016", "2018", "2019", "2020"],
+                correct: 2,
+                extra: "वर्ष 2019 में मॉरीशस को पहला भागीदार देश और उत्तराखंड को भागीदार राज्य बनाया गया था।"
+            },
+            {
+                q: "15. हरियाणा के किस जिले में 'रानी की ड्योढ़ी' (Rani Ki Deorhi) नामक ऐतिहासिक इमारत स्थित है?",
+                options: ["रेवाड़ी", "महेंद्रगढ़", "गुरुग्राम", "झज्जर"],
+                correct: 0,
+                extra: "इसका निर्माण 1675 ईस्वी में राव नंदराम सिंह के पुत्र राव मित्रसेन द्वारा करवाया गया था।"
+            },
+            {
+                q: "16. हरियाणा में 'पंडित दीनदयाल उपाध्याय स्वास्थ्य विज्ञान विश्वविद्यालय' किस जिले में स्थापित किया गया है?",
+                options: ["करनाल (कुटेल)", "रोहतक", "झज्जर (बाढ़सा)", "पंचकूला"],
+                correct: 0,
+                extra: "यह करनाल जिले के कुटेल गांव में स्थित है। यह राज्य में चिकित्सा शिक्षा और अनुसंधान का एक प्रमुख केंद्र है।"
+            },
+            {
+                q: "17. हरियाणा के किस शासक ने 'हिसार-ए-फिरोजा' की स्थापना के समय 'गुजरी महल' का निर्माण करवाया था?",
+                options: ["फिरोज शाह तुगलक", "मुहम्मद बिन तुगलक", "शेरशाह सूरी", "इब्राहिम लोदी"],
+                correct: 0,
+                extra: "इसे 1354 ईस्वी में फिरोज शाह तुगलक ने अपनी प्रेमिका गुजरी के लिए बनवाया था। इसमें काले पत्थरों का अधिक उपयोग किया गया है।"
+            },
+            {
+                q: "18. हरियाणा में 'चंडीगढ़ उच्च न्यायालय' के भवन का डिजाइन किस वास्तुकार ने तैयार किया था?",
+                options: ["ली कार्बजिए", "पियरे जेनेरेट", "मैथ्यू नोविकी", "एडविन लुटियंस"],
+                correct: 0,
+                extra: "इस भवन को 'पैलेस ऑफ जस्टिस' (Palace of Justice) भी कहा जाता है। 1955 में इसे शिमला से चंडीगढ़ स्थानांतरित किया गया था।"
+            },
+            {
+                q: "19. हरियाणा में 'सूरजकुंड मेले' के किस संस्करण में पहली बार 'थीम स्टेट' (Theme State) की अवधारणा शुरू की गई थी?",
+                options: ["1987 (पहला संस्करण)", "1989 (तीसरा संस्करण)", "1991 (पांचवां संस्करण)", "2013 (27वां संस्करण)"],
+                correct: 1,
+                extra: "वर्ष 1989 में 'राजस्थान' को पहला थीम स्टेट चुना गया था। 2013 में इसे अंतरराष्ट्रीय स्तर का दर्जा दिया गया।"
+            },
+            {
+                q: "20. हरियाणा के किस जिले में 'राष्ट्रीय रोग नियंत्रण केंद्र' (NCDC) की क्षेत्रीय शाखा स्थापित की जा रही है?",
+                options: ["अंबाला", "पंचकूला", "गुरुग्राम", "रोहतक"],
+                correct: 0,
+                extra: "यह केंद्र अंबाला के नग्गल गांव में स्थापित किया गया है जो उत्तरी भारत के राज्यों को संक्रामक रोगों की जांच में सहायता प्रदान करता है।"
+            },
+            {
+                q: "21. हरियाणा की कौन सी झील 'अरावली पर्वतमाला' के भीतर स्थित है और राज्य की सबसे बड़ी प्राकृतिक झील मानी जाती है?",
+                options: ["दमदमा झील", "बड़खल झील", "सुल्तानपुर झील", "कोटला झील"],
+                correct: 0,
+                extra: "यह गुरुग्राम जिले के सोहना के पास स्थित है। यह लगभग 3,000 एकड़ क्षेत्र में फैली हुई है।"
+            },
+            {
+                q: "22. हरियाणा में 'छड़ी नृत्य' (Chhadi Dance) किस त्योहार के अवसर पर किया जाता है?",
+                options: ["तीज", "गुग्गा नवमी", "होली", "लोहड़ी"],
+                correct: 1,
+                extra: "यह भाद्रपद मास की नवमी को मनाया जाता है। इसमें पुरुष भक्त बांस की छड़ी पर मोरपंख और रंगीन कपड़े बांधकर नृत्य करते हैं।"
+            },
+            {
+                q: "23. हरियाणा के किस जिले में 'माधवगढ़ का किला' स्थित है, जिसे पर्यटन स्थल के रूप में विकसित किया गया है?",
+                options: ["महेंद्रगढ़", "रेवाड़ी", "भिवानी", "नूंह"],
+                correct: 0,
+                extra: "यह किला अरावली की पहाड़ियों की चोटी पर स्थित है। इसका निर्माण जयपुर के शासक सवाई माधो सिंह प्रथम द्वारा करवाया गया था।"
+            },
+            {
+                q: "24. हरियाणा में 'मुर्राह भैंस' को स्थानीय भाषा में किस नाम से पुकारा जाता है?",
+                options: ["काला सोना (Black Gold)", "हरियाणा की रानी", "दूध की गंगा", "श्वेत मोती"],
+                correct: 0,
+                extra: "मुर्राह भैंस का मूल स्थान हरियाणा का रोहतक, हिसार और जींद क्षेत्र माना जाता है। यह प्रतिदिन 15 से 25 लीटर तक दूध दे सकती है।"
+            },
+            {
+                q: "25. हरियाणा के किस जिले में 'अटल पार्क' (Atal Park) और 'स्मृति केंद्र' स्थापित किया गया है?",
+                options: ["गुरुग्राम", "करनाल", "पंचकूला", "फरीदाबाद"],
+                correct: 1,
+                extra: "यह करनाल के सेक्टर-8 में स्थित है। इसके अलावा गुरुग्राम में भी 'अटल स्मृति उद्यान' विकसित किया गया है।"
+            },
+            {
+                q: "26. हरियाणा में 'हरियाणा कला परिषद' का मुख्यालय चंडीगढ़ से किस जिले में स्थानांतरित किया गया है?",
+                options: ["कुरुक्षेत्र", "पंचकूला", "रोहतक", "गुरुग्राम"],
+                correct: 0,
+                extra: "इसे कुरुक्षेत्र के 'मल्टी आर्ट कल्चरल सेंटर' (MACC) में स्थानांतरित किया गया है।"
+            },
+            {
+                q: "27. हरियाणा के किस साहित्यकार ने 'अमृतवाणी' नामक ग्रंथ की रचना की थी?",
+                options: ["संत गरीबदास", "संत निश्चलदास", "सूरदास", "बनारसीदास"],
+                correct: 0,
+                extra: "इनका जन्म झज्जर जिले के छुड़ानी गांव में हुआ था। इनकी वाणी में लगभग 24,000 पद संकलित हैं।"
+            },
+            {
+                q: "28. हरियाणा में 'हरियाणा राज्य जैव विविधता बोर्ड' (Haryana State Biodiversity Board) का गठन किस वर्ष किया गया था?",
+                options: ["2001", "2005", "2010", "2014"],
+                correct: 0,
+                extra: "इसका मुख्यालय पंचकूला में स्थित है। यह जैव विविधता अधिनियम 2002 के प्रावधानों के तहत कार्य करता है।"
+            },
+            {
+                q: "29. हरियाणा के किस जिले में 'तीर्थराज कपाल मोचन' के पास 'ऋण मोचन' और 'सूर्यकुंड' सरोवर स्थित हैं?",
+                options: ["यमुनानगर", "कुरुक्षेत्र", "कैथल", "जींद"],
+                correct: 0,
+                extra: "मान्यता है कि महाभारत युद्ध के बाद पांडवों ने और त्रेतायुग में भगवान राम ने यहां स्नान कर अपने अस्त्र-शस्त्र धोए थे।"
+            },
+            {
+                q: "30. हरियाणा में 'दक्षिण हरियाणा बिजली वितरण निगम' (DHBVN) का मुख्यालय कहां स्थित है?",
+                options: ["हिसार", "गुरुग्राम", "फरीदाबाद", "रेवाड़ी"],
+                correct: 0,
+                extra: "जबकि 'उत्तर हरियाणा बिजली वितरण निगम' (UHBVN) का मुख्यालय पंचकूला में स्थित है।"
+            },
+            {
+                q: "31. हरियाणा के किस जिले में 'ख्वाजा खिजर का मकबरा' स्थित है, जिसे इब्राहिम लोदी ने बनवाया था?",
+                options: ["सोनीपत", "पानीपत", "करनाल", "कैथल"],
+                correct: 0,
+                extra: "इसका निर्माण 1522-1524 ईस्वी के बीच लाल बलुआ पत्थर और कंकड़ पत्थर से किया गया था। यह पठान वास्तुकला का उत्कृष्ट उदाहरण है।"
+            },
+            {
+                q: "32. हरियाणा में 'पंडित लख्मीचंद स्टेट यूनिवर्सिटी ऑफ परफॉर्मिंग एंड विजुअल आर्ट्स' (SUPVA) कहां स्थित है?",
+                options: ["रोहतक", "सोनीपत", "कुरुक्षेत्र", "गुरुग्राम"],
+                correct: 0,
+                extra: "इसकी स्थापना 2014 में चार अलग-अलग संस्थानों को मिलाकर की गई थी। यह कला, फिल्म, डिजाइन और फैशन के लिए प्रसिद्ध है।"
+            },
+            {
+                q: "33. हरियाणा की किस नदी को प्राचीन काल में 'अरुणा' (Aruna) के नाम से जाना जाता था?",
+                options: ["मारकंडा", "सरस्वती", "घग्गर", "टांगरी"],
+                correct: 0,
+                extra: "यह हिमाचल प्रदेश के नाहन की शिवालिक पहाड़ियों से निकलती है और कुरुक्षेत्र के पास सनिसा झील में सरस्वती नदी से मिल जाती है।"
+            },
+            {
+                q: "34. हरियाणा में 'असहयोग आंदोलन' के दौरान किसने अपनी 'राय बहादुर' की उपाधि अंग्रेजों को वापस लौटा दी थी?",
+                options: ["लाला मुरलीधर", "सर छोटूराम", "लाला लाजपत राय", "पंडित नेकीराम शर्मा"],
+                correct: 0,
+                extra: "इन्हें 'ग्रैंड ओल्ड मैन ऑफ पंजाब' भी कहा जाता है। इनका जन्म पलवल में हुआ था और कर्मभूमि अंबाला रही थी।"
+            },
+            {
+                q: "35. हरियाणा के किस जिले में 'बाबा बंदा सिंह बहादुर' ने अपनी राजधानी 'लोहगढ़' (Lohgarh) बनाई थी?",
+                options: ["यमुनानगर", "अंबाला", "पंचकूला", "कुरुक्षेत्र"],
+                correct: 0,
+                extra: "लोहगढ़ यमुनानगर के सढौरा के पास स्थित है। यहां से बाबा बंदा सिंह बहादुर ने गुरु नानक देव और गुरु गोबिंद सिंह जी के नाम के सिक्के जारी किए थे।"
+            },
+            {
+                q: "36. हरियाणा में 'मुख्यमंत्री विवाह शगुन योजना' के तहत अधिकतम कितनी राशि की सहायता प्रदान की जाती है?",
+                options: ["₹41,000", "₹51,000", "₹71,000", "₹1,01,000"],
+                correct: 2,
+                extra: "यह अधिकतम राशि अनुसूचित जाति, विमुक्त जाति और टपरीवास जाति के बीपीएल परिवारों की बेटियों के विवाह के लिए दी जाती है।"
+            },
+            {
+                q: "37. हरियाणा के किस जिले में 'केंद्रीय मिट्टी लवणता अनुसंधान संस्थान' (CSSRI) स्थित है?",
+                options: ["करनाल", "हिसार", "सिरसा", "झज्जर"],
+                correct: 0,
+                extra: "इसकी स्थापना 1969 में भारतीय कृषि अनुसंधान परिषद (ICAR) के तहत की गई थी।"
+            },
+            {
+                q: "38. हरियाणा में 'छछरौली के विद्रोह' (1818) का नेतृत्व किसने किया था?",
+                options: ["जोध सिंह", "प्रताप सिंह", "गुलाब सिंह", "अजीत सिंह"],
+                correct: 0,
+                extra: "छछरौली रियासत को 'कलसिया रियासत' के नाम से भी जाना जाता था। जोध सिंह ने ब्रिटिश ईस्ट इंडिया कंपनी के हस्तक्षेप के खिलाफ विद्रोह किया था।"
+            },
+            {
+                q: "39. हरियाणा के किस जिले में 'भीमा देवी मंदिर परिसर' स्थित है, जिसे 'उत्तर भारत का खजुराहो' कहा जाता है?",
+                options: ["पिंजौर (पंचकूला)", "पेहोवा (कुरुक्षेत्र)", "बेरी (झज्जर)", "अग्रोहा (हिसार)"],
+                correct: 0,
+                extra: "यह मंदिर 8वीं से 11वीं शताब्दी के बीच गुर्जर प्रतिहार काल में बनाया गया था।"
+            },
+            {
+                q: "40. हरियाणा में 'हरियाणा खादी एवं ग्रामोद्योग बोर्ड' की स्थापना किस वर्ष हुई थी?",
+                options: ["1 फरवरी 1969", "1 नवंबर 1966", "15 अगस्त 1972", "2 अक्टूबर 1968"],
+                correct: 0,
+                extra: "इसका मुख्यालय पंचकूला में है। यह ग्रामीण क्षेत्रों में लघु और कुटीर उद्योगों को बढ़ावा देने का कार्य करता है।"
+            },
+            {
+                q: "41. हरियाणा के किस जिले में 'बीर शिकारगढ़ वन्यजीव अभयारण्य' स्थित है?",
+                options: ["पंचकूला", "यमुनानगर", "रेवाड़ी", "सिरसा"],
+                correct: 0,
+                extra: "इसे वर्ष 1975 में वन्यजीव अभयारण्य घोषित किया गया था। यह सांभर, चीतल और नीलगाय के लिए प्रसिद्ध है।"
+            },
+            {
+                q: "42. हरियाणा में 'राष्ट्रीय विद्युत प्रशिक्षण संस्थान' (NPTI) का मुख्यालय कहां स्थित है?",
+                options: ["फरीदाबाद", "गुरुग्राम", "पानीपत", "हिसार"],
+                correct: 0,
+                extra: "यह भारत सरकार के विद्युत मंत्रालय के अधीन एक स्वायत्त निकाय है जो बिजली क्षेत्र के पेशेवरों को प्रशिक्षण देता है।"
+            },
+            {
+                q: "43. हरियाणा के किस जिले में 'संत ताराचंद जी महाराज की कुटिया' और 'बाबा भूमण शाह' का प्रसिद्ध डेरा स्थित है?",
+                options: ["सिरसा", "फतेहाबाद", "हिसार", "जींद"],
+                correct: 0,
+                extra: "बाबा भूमण शाह का मुख्य डेरा सिरसा के संगर साधा गांव में स्थित है। वे कंबोज समुदाय के प्रमुख आध्यात्मिक गुरु माने जाते हैं।"
+            },
+            {
+                q: "44. हरियाणा में 'अंतरराष्ट्रीय बागवानी बाजार' (International Horticulture Market) किस जिले में स्थापित किया जा रहा है?",
+                options: ["गन्नौर (सोनीपत)", "घरौंडा (करनाल)", "लाडवा (कुरुक्षेत्र)", "होडल (पलवल)"],
+                correct: 0,
+                extra: "इसे पेरिस के 'रंगिस' (Rungis) बाजार की तर्ज पर लगभग 544 एकड़ भूमि पर विकसित किया जा रहा है।"
+            },
+            {
+                q: "45. हरियाणा की पहली महिला 'सत्याग्रही' कौन थीं जिन्हें स्वतंत्रता आंदोलन के दौरान जेल जाना पड़ा था?",
+                options: ["चांदबाई", "अरुणा आसफ अली", "सुचेता कृपलानी", "दुर्गा भाभी"],
+                correct: 0,
+                extra: "चांदबाई सिरसा जिले से संबंधित थीं। उन्होंने 1930 के सविनय अवज्ञा आंदोलन में सक्रिय रूप से भाग लिया था।"
+            },
+            {
+                q: "46. हरियाणा के किस जिले में 'मेहम की बावड़ी' (सैदुलाल की बावड़ी) स्थित है?",
+                options: ["रोहतक", "झज्जर", "हिसार", "भिवानी"],
+                correct: 0,
+                extra: "इसका निर्माण 1656 ईस्वी में मुगल बादशाह शाहजहां के शासनकाल के दौरान 'सैदु कलाल' द्वारा करवाया गया था। इसे 'ज्ञानी चोर की गुफा' भी कहा जाता है।"
+            },
+            {
+                q: "47. हरियाणा में 'राजीव गांधी एजुकेशन सिटी' किस जिले में स्थित है?",
+                options: ["सोनीपत (राई)", "गुरुग्राम", "पंचकूला", "झज्जर"],
+                correct: 0,
+                extra: "यह कुंडली-मानेसर-पलवल (KMP) एक्सप्रेसवे के पास स्थित है और यहां कई प्रतिष्ठित राष्ट्रीय और अंतरराष्ट्रीय विश्वविद्यालय स्थित हैं।"
+            },
+            {
+                q: "48. हरियाणा के किस जिले में 'असीगढ़ का किला' (हांसी का किला) स्थित है, जिसका निर्माण पृथ्वीराज चौहान ने करवाया था?",
+                options: ["हिसार", "फतेहाबाद", "सिरसा", "जींद"],
+                correct: 0,
+                extra: "इसे 'तलवारों का किला' भी कहा जाता है क्योंकि यहां तलवार निर्माण की फैक्ट्री हुआ करती थी।"
+            },
+            {
+                q: "49. हरियाणा में 'चैतन्य महाप्रभु' का संबंध किस तीर्थ स्थल से माना जाता है?",
+                options: ["कुबेर तीर्थ (कुरुक्षेत्र)", "पेहोवा तीर्थ", "कपाल मोचन", "पांडु पिंडारा"],
+                correct: 0,
+                extra: "कुरुक्षेत्र में 'गौड़ीय मठ' की स्थापना भी चैतन्य महाप्रभु के अनुयायियों द्वारा की गई थी।"
+            },
+            {
+                q: "50. हरियाणा में 'हथिनी कुंड बैराज' (Hathni Kund Barrage) किस पुराने बांध के स्थान पर बनाया गया है?",
+                options: ["ताजेवाला बांध", "ओटू बैराज", "कौशल्या बांध", "मसानी बैराज"],
+                correct: 0,
+                extra: "ताजेवाला बांध 1873 में बनाया गया था। इसके स्थान पर 1996-1999 के बीच यमुनानगर जिले में यमुना नदी पर हथिनी कुंड बैराज का निर्माण किया गया।"
+            }
+        ];
+
+        // ==========================================
+        // 2. FIREBASE INITIALIZATION & TRACKING
+        // ==========================================
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'prepzora-haryana-gk-50';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let allAttemptsList = [];
+
+        async function initFirebase() {
+            if (!firebaseConfig) {
+                console.warn("Firebase config unavailable.");
+                return;
+            }
+            try {
+                const app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                onAuthStateChanged(auth, (user) => {
+                    currentUser = user;
+                    if (user && db) {
+                        listenToStudentAttempts();
+                    }
+                });
+            } catch (err) {
+                console.error("Firebase init error:", err);
+            }
+        }
+
+        function listenToStudentAttempts() {
+            if (!db || !currentUser) return;
+            const attemptsRef = collection(db, 'artifacts', appId, 'public', 'data', 'quiz_attempts');
+            onSnapshot(attemptsRef, (snapshot) => {
+                const records = [];
+                snapshot.forEach((docSnap) => {
+                    records.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                // Sort newest first in JS memory
+                records.sort((a, b) => (b.timestampMs || 0) - (a.timestampMs || 0));
+                allAttemptsList = records;
+
+                // Update live counters in UI
+                document.getElementById('live-total-attempts').textContent = records.length;
+                document.getElementById('admin-total-count').textContent = records.length;
+                renderAdminTable();
+            }, (error) => {
+                console.error("Firestore read error:", error);
+            });
+        }
+
+        async function saveAttemptToFirestore(attemptData) {
+            if (!db || !currentUser) return;
+            try {
+                const attemptsRef = collection(db, 'artifacts', appId, 'public', 'data', 'quiz_attempts');
+                await addDoc(attemptsRef, attemptData);
+            } catch (err) {
+                console.error("Error saving attempt:", err);
+            }
+        }
+
+        initFirebase();
+
+        // ==========================================
+        // 3. SOUND EFFECTS (WEB AUDIO API)
+        // ==========================================
+        let audioCtx = null;
+        function getAudioContext() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            return audioCtx;
+        }
+
+        function playSuccessSound() {
+            try {
+                const ctx = getAudioContext();
+                const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+                notes.forEach((freq, idx) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, ctx.currentTime + idx * 0.08);
+                    gain.gain.setValueAtTime(0.18, ctx.currentTime + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.08 + 0.35);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(ctx.currentTime + idx * 0.08);
+                    osc.stop(ctx.currentTime + idx * 0.08 + 0.36);
+                });
+            } catch (e) {}
+        }
+
+        function playWrongSound() {
+            try {
+                const ctx = getAudioContext();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(220, ctx.currentTime);
+                osc.frequency.linearRampToValueAtTime(130, ctx.currentTime + 0.35);
+                gain.gain.setValueAtTime(0.15, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.36);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.37);
+            } catch (e) {}
+        }
+
+        // ==========================================
+        // 4. CELEBRATION RIBBONS & CONFETTI ANIMATION
+        // ==========================================
+        const canvas = document.getElementById('celebration-canvas');
+        const ctx = canvas.getContext('2d');
+        let ribbons = [];
+        let animFrameId = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function launchCelebrationRibbons() {
+            const colors = ['#10B981', '#F59E0B', '#EC4899', '#6366F1', '#06B6D4', '#F43F5E', '#84CC16'];
+            ribbons = [];
+            for (let i = 0; i < 95; i++) {
+                ribbons.push({
+                    x: Math.random() * canvas.width,
+                    y: -20 - Math.random() * (canvas.height * 0.5),
+                    w: 8 + Math.random() * 8,
+                    h: 16 + Math.random() * 14,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    vy: 3.5 + Math.random() * 4.5,
+                    vx: (Math.random() - 0.5) * 3.5,
+                    angle: Math.random() * 360,
+                    spin: (Math.random() - 0.5) * 10,
+                    wobble: Math.random() * Math.PI * 2
+                });
+            }
+            if (animFrameId) cancelAnimationFrame(animFrameId);
+            animateRibbons();
+        }
+
+        function animateRibbons() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            let activeCount = 0;
+            ribbons.forEach((r) => {
+                r.y += r.vy;
+                r.wobble += 0.08;
+                r.x += r.vx + Math.sin(r.wobble) * 1.5;
+                r.angle += r.spin;
+
+                if (r.y < canvas.height + 40) {
+                    activeCount++;
+                    ctx.save();
+                    ctx.translate(r.x, r.y);
+                    ctx.rotate((r.angle * Math.PI) / 180);
+                    ctx.fillStyle = r.color;
+                    ctx.fillRect(-r.w / 2, -r.h / 2, r.w, r.h);
+                    ctx.restore();
+                }
+            });
+
+            if (activeCount > 0) {
+                animFrameId = requestAnimationFrame(animateRibbons);
+            } else {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+        }
+
+        // ==========================================
+        // 5. QUIZ STATE & CORE LOGIC
+        // ==========================================
+        let studentName = "";
+        let studentCity = "";
+        let currentIndex = 0;
+        let userAnswers = new Array(quizQuestions.length).fill(null); // stores selected option index
+        let correctCount = 0;
+        let wrongCount = 0;
+        let totalSecondsLeft = 30 * 60; // 30 minutes = 1800 seconds
+        let timerInterval = null;
+        let isQuizSubmitted = false;
+
+        // DOM Elements
+        const startScreen = document.getElementById('start-screen');
+        const quizScreen = document.getElementById('quiz-screen');
+        const resultScreen = document.getElementById('result-screen');
+        const adminScreen = document.getElementById('admin-screen');
+        const liveStatsBar = document.getElementById('live-stats-bar');
+
+        const statProgress = document.getElementById('stat-progress');
+        const statCorrect = document.getElementById('stat-correct');
+        const statWrong = document.getElementById('stat-wrong');
+        const statTimer = document.getElementById('stat-timer');
+
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const extraInfoBox = document.getElementById('extra-info-box');
+        const extraInfoText = document.getElementById('extra-info-text');
+        const qNumberBadge = document.getElementById('q-number-badge');
+        const qStatusTag = document.getElementById('q-status-tag');
+
+        const wrongCartoonModal = document.getElementById('wrong-cartoon-modal');
+        const closeCartoonBtn = document.getElementById('close-cartoon-btn');
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            const content = document.getElementById('toast-content');
+            content.textContent = msg;
+            box.classList.remove('hidden');
+            setTimeout(() => {
+                box.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Start Form Submission
+        document.getElementById('start-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nameVal = document.getElementById('student-name').value.trim();
+            const cityVal = document.getElementById('student-city').value.trim();
+
+            if (!nameVal) {
+                showToast("कृपया अपना नाम दर्ज करें!");
+                return;
+            }
+
+            studentName = nameVal;
+            studentCity = cityVal || "हरियाणा";
+            document.getElementById('display-student-name').textContent = `${studentName} (${studentCity})`;
+
+            // Reset State
+            currentIndex = 0;
+            userAnswers = new Array(quizQuestions.length).fill(null);
+            correctCount = 0;
+            wrongCount = 0;
+            totalSecondsLeft = 30 * 60;
+            isQuizSubmitted = false;
+
+            updateLiveStats();
+            buildQuestionPalette();
+            renderQuestion(0);
+
+            startScreen.classList.add('hidden');
+            resultScreen.classList.add('hidden');
+            adminScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            liveStatsBar.classList.remove('hidden');
+
+            startCountdownTimer();
+        });
+
+        function startCountdownTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                totalSecondsLeft--;
+                updateTimerDisplay();
+                if (totalSecondsLeft <= 0) {
+                    clearInterval(timerInterval);
+                    showToast("⏰ 30 मिनट का समय समाप्त हो गया! टेस्ट स्वतः सबमिट हो रहा है।");
+                    finishQuiz();
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(Math.max(0, totalSecondsLeft) / 60);
+            const secs = Math.max(0, totalSecondsLeft) % 60;
+            statTimer.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+
+            const timerBadge = document.getElementById('timer-badge');
+            if (totalSecondsLeft <= 120) {
+                timerBadge.classList.remove('bg-amber-500', 'text-slate-950');
+                timerBadge.classList.add('bg-rose-600', 'text-white', 'animate-pulse');
+            } else {
+                timerBadge.classList.add('bg-amber-500', 'text-slate-950');
+                timerBadge.classList.remove('bg-rose-600', 'text-white', 'animate-pulse');
+            }
+        }
+
+        function updateLiveStats() {
+            statProgress.textContent = `${currentIndex + 1} / ${quizQuestions.length}`;
+            statCorrect.textContent = correctCount;
+            statWrong.textContent = wrongCount;
+        }
+
+        function buildQuestionPalette() {
+            const grid = document.getElementById('palette-grid');
+            grid.innerHTML = '';
+            quizQuestions.forEach((_, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.id = `pal-btn-${idx}`;
+                btn.textContent = idx + 1;
+                btn.className = "py-1.5 rounded-lg font-black text-xs sm:text-sm bg-slate-200 text-slate-800 hover:bg-indigo-200 transition cursor-pointer";
+                btn.addEventListener('click', () => {
+                    renderQuestion(idx);
+                });
+                grid.appendChild(btn);
+            });
+        }
+
+        function updatePaletteButton(idx) {
+            const btn = document.getElementById(`pal-btn-${idx}`);
+            if (!btn) return;
+            const ans = userAnswers[idx];
+            btn.className = "py-1.5 rounded-lg font-black text-xs sm:text-sm transition cursor-pointer ";
+            if (ans === null) {
+                btn.className += (idx === currentIndex)
+                    ? "bg-indigo-600 text-white ring-2 ring-indigo-300"
+                    : "bg-slate-200 text-slate-800 hover:bg-indigo-200";
+            } else if (ans === quizQuestions[idx].correct) {
+                btn.className += "bg-emerald-500 text-white";
+            } else {
+                btn.className += "bg-rose-500 text-white";
+            }
+        }
+
+        function renderQuestion(idx) {
+            currentIndex = idx;
+            const item = quizQuestions[idx];
+            const selectedAns = userAnswers[idx];
+            const optionLetters = ['A', 'B', 'C', 'D'];
+
+            qNumberBadge.textContent = `प्रश्न ${idx + 1} / ${quizQuestions.length}`;
+            questionText.textContent = item.q;
+            updateLiveStats();
+
+            // Update all palette highlights
+            quizQuestions.forEach((_, i) => updatePaletteButton(i));
+
+            // Render Options
+            optionsContainer.innerHTML = '';
+            item.options.forEach((optText, optIdx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+
+                // Base bold styling
+                let btnClasses = "w-full text-left p-3.5 sm:p-4 rounded-2xl border-3 font-extrabold text-base sm:text-xl transition-all flex items-center justify-between gap-3 ";
+
+                if (selectedAns === null && !isQuizSubmitted) {
+                    // Unanswered state
+                    btnClasses += "bg-slate-50 hover:bg-indigo-50 border-slate-300 hover:border-indigo-500 text-slate-900 cursor-pointer active:scale-[0.99] shadow-xs";
+                } else {
+                    // Answered or Review state -> Lock options
+                    btn.disabled = true;
+                    if (optIdx === item.correct) {
+                        // Correct option turns bright GREEN
+                        btnClasses += "bg-emerald-500 border-emerald-700 text-white shadow-lg scale-[1.01]";
+                    } else if (optIdx === selectedAns && selectedAns !== item.correct) {
+                        // Wrong selected option turns bright RED
+                        btnClasses += "bg-rose-500 border-rose-700 text-white shadow-md";
+                    } else {
+                        btnClasses += "bg-slate-100 border-slate-200 text-slate-500 opacity-75";
+                    }
+                }
+
+                btn.className = btnClasses;
+
+                // Option Label + Text
+                const leftSpan = document.createElement('span');
+                leftSpan.className = "flex items-center gap-3";
+                leftSpan.innerHTML = `
+                    <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center font-black text-sm sm:text-base shrink-0 ${
+                        (selectedAns !== null || isQuizSubmitted) && optIdx === item.correct
+                            ? 'bg-white text-emerald-700'
+                            : (selectedAns === optIdx && optIdx !== item.correct)
+                                ? 'bg-white text-rose-700'
+                                : 'bg-indigo-600 text-white'
+                    }">
+                        ${optionLetters[optIdx]}
+                    </span>
+                    <span>${optText}</span>
+                `;
+
+                const rightBadge = document.createElement('span');
+                rightBadge.className = "text-lg sm:text-xl shrink-0";
+                if (selectedAns !== null || isQuizSubmitted) {
+                    if (optIdx === item.correct) rightBadge.textContent = "✅";
+                    else if (optIdx === selectedAns) rightBadge.textContent = "❌";
+                }
+
+                btn.appendChild(leftSpan);
+                btn.appendChild(rightBadge);
+
+                if (selectedAns === null && !isQuizSubmitted) {
+                    btn.addEventListener('click', () => handleOptionSelect(optIdx));
+                }
+
+                optionsContainer.appendChild(btn);
+            });
+
+            // Show or Hide Extra Info Box
+            if (selectedAns !== null || isQuizSubmitted) {
+                extraInfoText.textContent = item.extra;
+                extraInfoBox.classList.remove('hidden');
+                if (selectedAns === item.correct) {
+                    qStatusTag.textContent = "✅ सही उत्तर!";
+                    qStatusTag.className = "text-xs sm:text-sm font-black text-emerald-600";
+                } else if (selectedAns !== null) {
+                    qStatusTag.textContent = "❌ गलत उत्तर!";
+                    qStatusTag.className = "text-xs sm:text-sm font-black text-rose-600";
+                } else {
+                    qStatusTag.textContent = "⚪ अनुत्तरित";
+                    qStatusTag.className = "text-xs sm:text-sm font-black text-slate-500";
+                }
+            } else {
+                extraInfoBox.classList.add('hidden');
+                qStatusTag.textContent = "सही विकल्प चुनें";
+                qStatusTag.className = "text-xs sm:text-sm font-extrabold text-slate-500";
+            }
+
+            // Prev / Next button states
+            document.getElementById('prev-btn').disabled = (idx === 0);
+            document.getElementById('next-btn').textContent = (idx === quizQuestions.length - 1) ? "अंतिम प्रश्न 🏁" : "अगला प्रश्न ➡️";
+        }
+
+        function handleOptionSelect(selectedIdx) {
+            if (userAnswers[currentIndex] !== null || isQuizSubmitted) return;
+
+            userAnswers[currentIndex] = selectedIdx;
+            const isCorrect = (selectedIdx === quizQuestions[currentIndex].correct);
+
+            if (isCorrect) {
+                correctCount++;
+                playSuccessSound();
+                launchCelebrationRibbons();
+            } else {
+                wrongCount++;
+                playWrongSound();
+                // Show Laughing Finger-Pointing Cartoon Modal
+                wrongCartoonModal.classList.remove('hidden');
+                wrongCartoonModal.classList.add('flex');
+            }
+
+            updateLiveStats();
+            renderQuestion(currentIndex);
+        }
+
+        // Close Wrong Cartoon Popup
+        closeCartoonBtn.addEventListener('click', () => {
+            wrongCartoonModal.classList.add('hidden');
+            wrongCartoonModal.classList.remove('flex');
+        });
+
+        // Navigation Buttons
+        document.getElementById('prev-btn').addEventListener('click', () => {
+            if (currentIndex > 0) renderQuestion(currentIndex - 1);
+        });
+
+        document.getElementById('next-btn').addEventListener('click', () => {
+            if (currentIndex < quizQuestions.length - 1) {
+                renderQuestion(currentIndex + 1);
+            } else {
+                finishQuiz();
+            }
+        });
+
+        document.getElementById('toggle-palette-btn').addEventListener('click', () => {
+            document.getElementById('question-palette-box').classList.toggle('hidden');
+        });
+
+        document.getElementById('submit-quiz-btn').addEventListener('click', () => {
+            finishQuiz();
+        });
+
+        // Finish Quiz & Save to Firebase
+        async function finishQuiz() {
+            if (timerInterval) clearInterval(timerInterval);
+            isQuizSubmitted = true;
+
+            const unattempted = userAnswers.filter(a => a === null).length;
+            const percentage = Math.round((correctCount / quizQuestions.length) * 100);
+            const timeSpentSec = (30 * 60) - Math.max(0, totalSecondsLeft);
+            const spentMins = Math.floor(timeSpentSec / 60);
+            const spentSecs = timeSpentSec % 60;
+            const formattedTimeTaken = `${String(spentMins).padStart(2, '0')}:${String(spentSecs).padStart(2, '0')}`;
+
+            // Populate Result Screen
+            document.getElementById('result-student-info').textContent = `${studentName} (${studentCity})`;
+            document.getElementById('res-score').textContent = `${correctCount} / ${quizQuestions.length}`;
+            document.getElementById('res-percent').textContent = `${percentage}% अंक`;
+            document.getElementById('res-correct').textContent = correctCount;
+            document.getElementById('res-wrong').textContent = wrongCount;
+            document.getElementById('res-unattempted').textContent = unattempted;
+            document.getElementById('res-time').textContent = formattedTimeTaken;
+
+            quizScreen.classList.add('hidden');
+            liveStatsBar.classList.add('hidden');
+            resultScreen.classList.remove('hidden');
+
+            if (correctCount >= 25) {
+                launchCelebrationRibbons();
+                playSuccessSound();
+            }
+
+            // Format Indian Date & Time
+            const now = new Date();
+            const dateStr = now.toLocaleString('hi-IN', {
+                day: '2-digit',
+                month: 'short',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            // Save Attempt Record in Firestore
+            await saveAttemptToFirestore({
+                name: studentName,
+                city: studentCity,
+                score: correctCount,
+                total: quizQuestions.length,
+                correct: correctCount,
+                wrong: wrongCount,
+                unattempted: unattempted,
+                timeTaken: formattedTimeTaken,
+                dateFormatted: dateStr,
+                timestampMs: Date.now()
+            });
+        }
+
+        // Result Screen Buttons
+        document.getElementById('review-answers-btn').addEventListener('click', () => {
+            resultScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            liveStatsBar.classList.remove('hidden');
+            renderQuestion(0);
+        });
+
+        document.getElementById('restart-quiz-btn').addEventListener('click', () => {
+            resultScreen.classList.add('hidden');
+            startScreen.classList.remove('hidden');
+        });
+
+        // ==========================================
+        // 6. ADMIN / TEACHER DASHBOARD LOGIC
+        // ==========================================
+        let isAdminUnlocked = false;
+
+        function openAdminDashboard() {
+            startScreen.classList.add('hidden');
+            quizScreen.classList.add('hidden');
+            resultScreen.classList.add('hidden');
+            liveStatsBar.classList.add('hidden');
+            adminScreen.classList.remove('hidden');
+
+            if (isAdminUnlocked) {
+                document.getElementById('admin-pin-box').classList.add('hidden');
+                document.getElementById('admin-data-container').classList.remove('hidden');
+                renderAdminTable();
+            } else {
+                document.getElementById('admin-pin-box').classList.remove('hidden');
+                document.getElementById('admin-data-container').classList.add('hidden');
+            }
+        }
+
+        document.getElementById('open-admin-btn').addEventListener('click', openAdminDashboard);
+        document.getElementById('result-admin-btn').addEventListener('click', openAdminDashboard);
+
+        document.getElementById('verify-pin-btn').addEventListener('click', () => {
+            const pin = document.getElementById('admin-pin-input').value.trim();
+            if (pin === "1234") {
+                isAdminUnlocked = true;
+                document.getElementById('admin-pin-box').classList.add('hidden');
+                document.getElementById('admin-data-container').classList.remove('hidden');
+                renderAdminTable();
+                showToast("✅ शिक्षक डैशबोर्ड खुल गया!");
+            } else {
+                showToast("❌ गलत पिन! कृपया 1234 दर्ज करें।");
+            }
+        });
+
+        document.getElementById('close-admin-btn').addEventListener('click', () => {
+            adminScreen.classList.add('hidden');
+            startScreen.classList.remove('hidden');
+        });
+
+        function renderAdminTable() {
+            const tbody = document.getElementById('admin-table-body');
+            if (!allAttemptsList || allAttemptsList.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="6" class="p-6 text-center text-slate-500 font-bold">
+                            अभी तक किसी विद्यार्थी ने टेस्ट पूरा नहीं किया है।
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = '';
+            allAttemptsList.forEach((rec, index) => {
+                const tr = document.createElement('tr');
+                tr.className = index % 2 === 0 ? 'bg-white' : 'bg-slate-50';
+                tr.innerHTML = `
+                    <td class="p-3 font-black text-indigo-700">${index + 1}</td>
+                    <td class="p-3 font-black text-slate-900">${escapeHtml(rec.name || 'अज्ञात')}</td>
+                    <td class="p-3 text-slate-700">${escapeHtml(rec.city || '-')}</td>
+                    <td class="p-3">
+                        <span class="bg-indigo-100 text-indigo-800 px-2.5 py-1 rounded-lg font-black">
+                            ${rec.score ?? 0} / 50
+                        </span>
+                    </td>
+                    <td class="p-3">
+                        <span class="text-emerald-600 font-black">✅ ${rec.correct ?? 0}</span> /
+                        <span class="text-rose-600 font-black">❌ ${rec.wrong ?? 0}</span>
+                    </td>
+                    <td class="p-3 text-xs text-slate-600">${escapeHtml(rec.dateFormatted || '-')}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+</html>
